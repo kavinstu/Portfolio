@@ -1,0 +1,187 @@
+// Default portfolio content — seeds localStorage on first load.
+// Edit these values directly, or edit them live via /admin (admin / admin123).
+export const defaultPortfolioData = {
+  profile: {
+    name: "Kavinkumar E D",
+    title: "Product-Focused Full-Stack Builder",
+    tagline: "Designs from user behaviour and workflow constraints first. Writes code second.",
+    location: "Sathyamangalam, Erode",
+    email: "kavinstu@gmail.com",
+    phone: "9500528376",
+    linkedin: "https://www.linkedin.com/in/kavinkumared",
+    github: "https://github.com/kavinstu",
+    summary:
+      "Product-focused builder with experience shipping full-stack systems under real constraints. Designs from user behaviour and workflow constraints first; writes code second. Comfortable balancing usability, speed, and implementation constraints during product iteration. Refined workflows based on observed user friction during demos and testing sessions. Strongest in products where reducing friction, speed of iteration, and practical usability matter more than engineering complexity.",
+    resumeUrl: "",
+  },
+  skills: [
+    {
+      category: "Product",
+      items: [
+        "User flow mapping",
+        "UX decision-making",
+        "Scope definition",
+        "MVP prioritization",
+        "Feature trade-offs",
+      ],
+    },
+    {
+      category: "AI Workflow",
+      items: ["Claude", "Cursor", "Copilot", "Lovable", "Rapid prototyping", "Workflow automation"],
+    },
+    {
+      category: "Design",
+      items: ["Figma (read & implement)", "Mobile-first layouts", "Simplified user flows"],
+    },
+    {
+      category: "Dev Stack",
+      items: ["React.js", "Node.js", "Express", "PostgreSQL", "HTML", "CSS", "Google OAuth 2.0"],
+    },
+    {
+      category: "Languages",
+      items: ["C", "C++"],
+    },
+  ],
+  projects: [
+    {
+      id: "p1",
+      title: "NFC → WhatsApp Real-Time Feedback & Service Booking",
+      period: "2025",
+      type: "Product + Full-Stack",
+      stack: ["NFC Tags", "WhatsApp Business API", "Node.js", "Webhooks"],
+      points: [
+        "Identified the core friction: users abandon feedback forms because they require app downloads and registration. Removed all three steps so users tap an NFC tag and land directly in a WhatsApp conversation with zero installs and zero onboarding.",
+        "Mapped the full journey (physical tap to webhook trigger to conversation flow to backend action) before writing any code. Designed for cross-vertical reuse across restaurants, hospitals, and service counters.",
+        "Refined onboarding after observing user hesitation during testing; removed unnecessary confirmation steps and reduced interaction flow from 6 steps to 1. Tested across two live service environments.",
+      ],
+      image: "",
+      liveUrl: "",
+      githubUrl: "",
+      featured: true,
+    },
+    {
+      id: "p2",
+      title: "Hybrid Learning Management System",
+      period: "2026 – Present",
+      type: "Product + Full-Stack",
+      stack: ["React.js", "Node.js", "PostgreSQL", "Secure Browser Engine"],
+      points: [
+        "Problem: online assessments allow rampant cheating; most LMS platforms do not gate exams behind real skill progress. Built a course platform where assessments unlock only after defined completion milestones, enforcing learning accountability structurally.",
+        "Designed a tamper-resistant exam layer: restricted copy-paste, tab-switching, and common cheating behaviours. Randomized question delivery from a 10,000+ question bank so no two students receive the same paper.",
+        "Slot-booking tied to progress gates required mapping full user states, retry logic, and backend state transitions before any UI was built. Prioritized mobile-first flow throughout.",
+        "Being developed as a workflow-oriented platform for internal academic assessment and course management within the college environment.",
+      ],
+      image: "",
+      liveUrl: "",
+      githubUrl: "",
+      featured: true,
+    },
+    {
+      id: "p3",
+      title: "Scarcity-Based Multi-Entity Evaluation Platform",
+      period: "2026 – Present",
+      type: "Product Design + Full-Stack",
+      stack: ["React.js", "Node.js", "PostgreSQL"],
+      points: [
+        "Core problem: score inflation in peer and faculty evaluation. Designed a platform that forces evaluators to distribute a fixed point pool, making lazy or inflated scoring structurally impossible.",
+        "Supports five entity types. Evaluators with historically consistent judgment carry more influence over outcomes. Feedback weighting considers faculty interaction time and session frequency for fairer evaluation.",
+        "Wrote a full product spec (SRS) before writing any code: scoped evaluation heads, scoring modes, anti-collusion logic, and monthly review cycles. Currently in active build.",
+        "Designed around real evaluation and feedback inconsistencies observed in internal academic review workflows within the college environment.",
+      ],
+      image: "",
+      liveUrl: "",
+      githubUrl: "",
+      featured: true,
+    },
+    {
+      id: "p4",
+      title: "DriveX — On-Demand Driver & Mechanic Booking",
+      period: "2026",
+      type: "Hackathon Build",
+      stack: ["React.js", "Node.js", "PostgreSQL", "Google Maps API", "JWT"],
+      points: [
+        "Scoped, designed, and shipped a mobile-responsive booking platform with real-time GPS tracking in a single overnight session at Innovators Hackathon. Used Claude and Cursor to rapidly prototype and ship the working build.",
+        "Defined the emergency vs. scheduled booking split, driver certification flow, and session handling as user journey constraints before writing any code. Then built to spec.",
+        "Working demo delivered within the hackathon window; selected for the final presentation round.",
+      ],
+      image: "",
+      liveUrl: "",
+      githubUrl: "",
+      featured: false,
+    },
+    {
+      id: "p5",
+      title: "CyberShield EMS — Environmental Monitoring for GMP Facilities",
+      period: "2026",
+      type: "Hackathon Build",
+      stack: ["React.js", "Node.js", "PostgreSQL", "Socket.io", "Encrypted Pipeline"],
+      points: [
+        "Designed for pharmaceutical GMP compliance: real-time tracking of temperature, humidity, and air quality with encrypted transmission, anomaly detection, audit logging, and tamper-proof storage.",
+        "Treated compliance requirements as product constraints from day one: defined data retention rules and alert thresholds before the UI. Live sensor data streamed via Socket.io with instant alert notifications.",
+        "Selected at a national-level offline hackathon (Israel–India Global Innovators Hackathon) for real-world compliance applicability, not technical complexity alone.",
+      ],
+      image: "",
+      liveUrl: "",
+      githubUrl: "",
+      featured: false,
+    },
+  ],
+  hackathons: [
+    {
+      id: "h1",
+      title: "CyberShield EMS",
+      event: "Israel–India Global Innovators Hackathon",
+      year: "2026",
+      mode: "National · Offline",
+      description: "Environmental monitoring platform for GMP-compliant pharmaceutical facilities.",
+    },
+    {
+      id: "h2",
+      title: "DriveX Platform",
+      event: "Innovators Hackathon",
+      year: "2026",
+      mode: "Offline",
+      description: "On-demand driver & mechanic booking with real-time GPS tracking.",
+    },
+    {
+      id: "h3",
+      title: "Multiple college-level events",
+      event: "Solo rapid-build projects",
+      year: "Ongoing",
+      mode: "AI-assisted workflows",
+      description: "Repeated solo builds under time pressure using AI-assisted tooling.",
+    },
+  ],
+  trackRecord: [
+    "Define the user problem, cut scope, ship something that works.",
+    "Prioritization under pressure, not just execution speed.",
+  ],
+  education: [
+    {
+      id: "e1",
+      degree: "B.E. Mechatronics Engineering",
+      institution: "Bannari Amman Institute of Technology",
+      years: "2023 – 2027",
+      detail: "CGPA: 6.63 · Sathyamangalam, Erode",
+    },
+    {
+      id: "e2",
+      degree: "Diploma Engineering in Mechatronics",
+      institution: "Kongu Polytechnic College",
+      years: "2021 – 2023",
+      detail: "Percentage: 78% · Perundarai, Erode",
+    },
+    {
+      id: "e3",
+      degree: "Higher Secondary",
+      institution: "Sri Ragavendra Matric Higher Secondary School",
+      years: "2016 – 2021",
+      detail: "Sathyamangalam, Erode",
+    },
+  ],
+};
+
+export const defaultAuth = {
+  username: "admin",
+  password: "admin123",
+};
